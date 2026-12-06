@@ -2,7 +2,7 @@
 
 <p align="center"><b>English</b> · <a href="README.pt-BR.md">Português (Brasil)</a></p>
 
-<p align="center">Small, focused browser extensions. Open source, private by default, each with its own pixel-art icon.</p>
+<p align="center">Small, specific browser extensions. Open source, private by default.</p>
 
 <table>
 <tr>
