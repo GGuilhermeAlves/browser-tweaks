@@ -20,7 +20,7 @@
 <td>
 <h3><a href="https://github.com/GGuilhermeAlves/Lampyris">Lampyris</a></h3>
 <sub>Named after <i>Lampyris noctiluca</i>, glow-worm</sub>
-<p>Arc-style Peek for any browser. Alt+click a link and it opens in a floating window over the page; promote it to a tab if it's worth keeping.</p>
+<p>Peek and Glance for any browser. Alt+click a link and it opens in a floating window over the page; promote it to a tab if it's worth keeping.</p>
 <p><a href="https://github.com/GGuilhermeAlves/Lampyris/releases/latest"><img src="https://img.shields.io/github/v/release/GGuilhermeAlves/Lampyris?label=release&color=2b3a6b" alt="release"></a> <img src="https://img.shields.io/badge/Chromium-supported-2b3a6b?logo=googlechrome&logoColor=white" alt="Chromium supported"> <img src="https://img.shields.io/badge/Firefox-140%2B-2b3a6b?logo=firefoxbrowser&logoColor=white" alt="Firefox 140+"></p>
 <p><a href="https://github.com/GGuilhermeAlves/Lampyris"><b>Repository</b></a> · <a href="https://github.com/GGuilhermeAlves/Lampyris/releases/latest"><b>Download</b></a></p>
 </td>

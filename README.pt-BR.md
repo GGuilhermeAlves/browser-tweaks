@@ -20,7 +20,7 @@
 <td>
 <h3><a href="https://github.com/GGuilhermeAlves/Lampyris">Lampyris</a></h3>
 <sub>Nome de <i>Lampyris noctiluca</i>, vaga-lume</sub>
-<p>O Peek do Arc em qualquer navegador. Alt+clique num link e ele abre numa janela flutuante por cima da página; se valer a pena, vira uma aba.</p>
+<p>Peek e Glance em qualquer navegador. Alt+clique num link e ele abre numa janela flutuante por cima da página; se valer a pena, vira uma aba.</p>
 <p><a href="https://github.com/GGuilhermeAlves/Lampyris/releases/latest"><img src="https://img.shields.io/github/v/release/GGuilhermeAlves/Lampyris?label=release&color=2b3a6b" alt="release"></a> <img src="https://img.shields.io/badge/Chromium-supported-2b3a6b?logo=googlechrome&logoColor=white" alt="Chromium supported"> <img src="https://img.shields.io/badge/Firefox-140%2B-2b3a6b?logo=firefoxbrowser&logoColor=white" alt="Firefox 140+"></p>
 <p><a href="https://github.com/GGuilhermeAlves/Lampyris"><b>Repositório</b></a> · <a href="https://github.com/GGuilhermeAlves/Lampyris/releases/latest"><b>Baixar</b></a></p>
 </td>
