@@ -35,6 +35,16 @@
 <p><a href="https://github.com/GGuilhermeAlves/Psittacus"><b>Repositório</b></a> · <a href="https://github.com/GGuilhermeAlves/Psittacus/releases/latest"><b>Baixar</b></a></p>
 </td>
 </tr>
+<tr>
+<td width="140" align="center"><a href="https://github.com/GGuilhermeAlves/Umbra"><img src="docs/umbra.png" width="112" alt="Umbra"></a></td>
+<td>
+<h3><a href="https://github.com/GGuilhermeAlves/Umbra">Umbra</a></h3>
+<sub>Nome da umbra, a parte mais escura de uma sombra, onde acontece o eclipse total</sub>
+<p>Tira a franja colorida das letras (text fringing) em painéis WOLED e QD-OLED e troca o quase preto dos temas escuros por preto de verdade. Ainda cuida do burn-in, evita o clarão de páginas brancas e tem uma lupa de antes/depois, cada função com seu botão.</p>
+<p><a href="https://github.com/GGuilhermeAlves/Umbra/releases/latest"><img src="https://img.shields.io/github/v/release/GGuilhermeAlves/Umbra?label=release&color=1c1c1c" alt="release"></a> <img src="https://img.shields.io/badge/Chromium-120%2B-1c1c1c?logo=googlechrome&logoColor=white" alt="Chromium 120+"> <img src="https://img.shields.io/badge/Firefox-140%2B-1c1c1c?logo=firefoxbrowser&logoColor=white" alt="Firefox 140+"></p>
+<p><a href="https://github.com/GGuilhermeAlves/Umbra"><b>Repositório</b></a> · <a href="https://github.com/GGuilhermeAlves/Umbra/releases/latest"><b>Baixar</b></a></p>
+</td>
+</tr>
 </table>
 
 <p align="center"><sub>Todas as extensões têm licença MIT e rodam inteiras no seu navegador.</sub></p>
